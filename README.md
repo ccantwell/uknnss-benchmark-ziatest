@@ -40,17 +40,6 @@ not just the time required to spawn processes on remote nodes,
 but also the time required by the interconnect
 to form inter-process connections capable of communicating.
 
-## Status
-
-Stable
-
-## Maintainers
-
-- @aturner-epcc ([https://github.com/aturner-epcc](https://github.com/aturner-epcc))
-
-**Important:** All results submitted should be based on the versions of IOR and
-mdtest included in this repository.
-
 ## Software
 
 - Ziatest
