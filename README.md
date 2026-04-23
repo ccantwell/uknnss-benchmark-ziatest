@@ -1,5 +1,12 @@
 # UK-NNSS Ziatest benchmark
 
+This repository contains information on the Ziatest benchmark for the UK NNSS
+procurement. 
+
+> [!IMPORTANT]
+> Please do not contact the benchmark or code maintainers directly with any questions. All questions must be submitted via the procurement response mechanism.
+
+## Benchmark Overview
 Ziatest is intended to provide a realistic assessment of
 both launch and wireup requirements of MPI applications.
 Accordingly, it exercises both the launch system of the environment
@@ -42,21 +49,14 @@ to form inter-process connections capable of communicating.
 
 ## Software
 
-- Ziatest
+The required software is provided in this repository.
 
-## Building the benchmark
-
-**Important:** All results submitted should be based on the version of
+> [!CAUTION]
+> All results submitted should be based on the version of
 the ziatest software included in this repository.
 
-### Permitted modifications
 
-The only permitted modifications allowed are those that
-modify the source code or build/installation files to resolve unavoidable compilation or
-runtime errors. Any modifications must be fully documented (e.g., as a pull request, diff or patch file)
-and reported with the benchmark results.
-
-### Manual build
+## Building the benchmark
 
 Ziatest has no software prerequisites besides a  MPI library.
 This test is included in the OpenMPI developers code base
@@ -75,6 +75,14 @@ make
 The ziatest.c program obtains the initial time stamp,
 and then executes the "mpirun" (or equivalent) command
 to initiate the actual benchmark (`./ziaprobe`).
+
+### Pre-approved code modifications
+
+The only permitted modifications allowed are those that
+modify the source code or build/installation files to resolve unavoidable compilation or
+runtime errors. Any modifications must be fully documented (e.g., as a pull request, diff or patch file)
+and reported with the benchmark results.
+
 
 ## Running the benchmark
 
@@ -139,25 +147,20 @@ or `min:sec` if the test took longer than 1 second.
 The slowest rank information is provided
 in the hopes it may prove of some diagnostic value.
 
+## Results
+
+## Reference data
+
 Example output from the [IsambardAI](https://docs.isambard.ac.uk/specs/#system-specifications-isambard-ai-phase-2) system is provided in
 the [example-output](./example-output/) directory.
 
-## Reporting results
 
-The primary figure of merit is the test completion time reported by the ziatest
-software.
+## License
 
-The bidder should provide:
+This benchmark description and any output files are released under the
+MIT license.
 
-- Details of any changes made to the ziatest source code
-  and modifications to any build files (e.g. configure scripts, makefiles)
-- Details of the build process for the ziatest software 
-- Details on how the benchmarks were run, including any batch job submission
-  scripts
-- All output from the benchmark, including the test completion time reported
-  by ziatest
-
-## Copyright
+## Ziatest code Copyright
 
 Copyright (c) 2008 Los Alamos National Security, LLC.  All rights reserved.<br>
 Modified by Sue Kelly, Sandia National Laboratories, January 2010, January 2012.<br>
