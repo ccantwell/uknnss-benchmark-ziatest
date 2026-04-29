@@ -151,9 +151,23 @@ in the hopes it may prove of some diagnostic value.
 
 ## Reference data
 
+### IsambardAI (GH200)
+
+| Nodes | Time (min:sec) |
+|-------|----------------|
+| 16    | 0:06           |
+| 256   | 0:13           |
+
 Example output from the [IsambardAI](https://docs.isambard.ac.uk/specs/#system-specifications-isambard-ai-phase-2) system is provided in
 the [example-output](./example-output/) directory.
 
+### Hunter (Mi300A)
+
+| Nodes | Time (min:sec) |
+|-------|----------------|
+| 1     | 0:04           |
+| 32    | 0:26           |
+| 64    | 0:20           |
 
 ## License
 
